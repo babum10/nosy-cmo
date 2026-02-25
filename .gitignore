@@ -1,0 +1,7 @@
+reports/
+seo/
+logs/
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
